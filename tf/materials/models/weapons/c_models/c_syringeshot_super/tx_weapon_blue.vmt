@@ -1,0 +1,9 @@
+"Patch"
+{
+	include "materials\models\weapons\c_models\c_syringeshot_super\tx_weapon.vmt"
+
+	insert
+	{
+		"$baseTexture" "models\weapons\c_models\c_syringeshot_super\tx_weapon_blue"
+	}
+}

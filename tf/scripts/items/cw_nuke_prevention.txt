@@ -1,0 +1,11 @@
+"items_game"
+{
+    "attributes"
+    {
+        "7001"
+        {
+            "name" "weapon exclusive to holiday"
+            "attribute_class" "FORCE_NOT_USED"
+        }
+    }
+}

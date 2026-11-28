@@ -1,0 +1,9 @@
+"Patch"
+{
+	include "materials\models\weapons\v_hammerfists\v_hammerfists.vmt"
+	
+	insert
+	{
+	"$baseTexture" "models\weapons\v_hammerfists\v_hammerfists_yellow"
+	}
+}

@@ -1,0 +1,9 @@
+"Patch"
+{
+	include "materials\models/weapons/c_items/c_medishotgun.vmt"
+	
+	insert
+	{
+	"$baseTexture" "models/weapons/c_items/c_medishotgun_grn"
+	}
+}
